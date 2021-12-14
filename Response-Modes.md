@@ -1,0 +1,1 @@
+The responses supported are `blade`, `api`, `inertia`  The config/formations.php `mode` determines responses.

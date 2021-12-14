@@ -1,1 +1,66 @@
-Welcome to the formations wiki!
+
+Add to a Laravel project using composer:
+```
+composer require dillingham/formation
+```
+
+Create a formation class using artisan:
+
+```
+php artisan make:formation ArticleFormation
+```
+
+
+```php
+<?php
+
+namespace App\Formations;
+
+use Dillingham\Formation\Filter;
+use Dillingham\Formation\Formation;
+
+class ArticleFormation extends Formation
+{
+    /**
+     * The model class,
+     *
+     * @var string
+     */
+    public $model = \App\Models\Article::class;
+    
+    /**
+     * The column to use for select options,
+     *
+     * @var string
+     */
+    public $display = 'title';
+    
+    /**
+     * The searchable columns,
+     *
+     * @var array
+     */
+    public $search = ['title', 'comments.body'];
+
+    /**
+     * The sortable columns.
+     *
+     * @var array
+     */
+    public $sort = ['created_at', 'comments'];
+
+    /**
+     * Define the filters.
+     *
+     * @return array
+     */
+    public function filters():array
+    {
+        return [
+            Filter::make('author')->related(),
+            Filter::make('published_at')->dateRange(),
+            Filter::make('comments')->countRange(),
+        ];
+    }
+}
+```
