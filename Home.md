@@ -14,10 +14,10 @@ php artisan make:formation ArticleFormation
 ```php
 <?php
 
-namespace App\Formations;
+namespace App\Http\Formations;
 
-use Dillingham\Formation\Filter;
-use Dillingham\Formation\Formation;
+use HeadlessLaravel\Formation\Filter;
+use HeadlessLaravel\Formation\Formation;
 
 class ArticleFormation extends Formation
 {
