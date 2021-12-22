@@ -1,7 +1,7 @@
 
 Add to a Laravel project using composer:
 ```
-composer require dillingham/formation
+composer require headlesslaravel/formations
 ```
 
 Create a formation class using artisan:
