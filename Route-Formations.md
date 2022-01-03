@@ -8,15 +8,15 @@ Route::formation('authors', AuthorFormation::class);
 ```
 | Method | Action | Endpoint | Name | Description |
 | --------|--------|----------|-------|-------------|
-| GET | index | /authors/ | authors.articles.index | List all authors |
-| GET | show | /authors/1 | authors.articles.show | Show single author |
-| GET | create | /authors/new | authors.articles.create | Show resources for creating an author |
-| POST | store | /authors/new | authors.articles.store | Handle the creating of a author |
-| GET | edit | /authors/1/edit | authors.articles.edit | Show resources for updating an author |
-| PUT | edit | /authors/1/edit | authors.articles.update | Handle the updating of a author |
-| DELETE | destroy | /authors/1/ | authors.articles.destory | Handle the destroying of a author |
-| PUT | restore | /authors/1/restore | authors.articles.restore | Handle the restoring of a author |
-| DELETE | force-delete | /authors/1/force-delete | authors.articles.force-delete | Handle the force deleting of a author |
+| GET | index | /authors/ | authors.articles.index |
+| GET | show | /authors/1 | authors.articles.show |
+| GET | create | /authors/new | authors.articles.create | 
+| POST | store | /authors/new | authors.articles.store | 
+| GET | edit | /authors/1/edit | authors.articles.edit | 
+| PUT | edit | /authors/1/edit | authors.articles.update | 
+| DELETE | destroy | /authors/1/ | authors.articles.destory | 
+| PUT | restore | /authors/1/restore | authors.articles.restore | 
+| DELETE | force-delete | /authors/1/force-delete | authors.articles.force-delete |
 
 ### Nested Resource Routes
 
