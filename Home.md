@@ -1,3 +1,4 @@
+### Install
 
 Add to a Laravel project using composer:
 ```
@@ -7,6 +8,9 @@ Publish assets (config etc)
 ```
 php artisan vendor:publish --provider="HeadlessLaravel\Formations\FormationProvider"
 ```
+
+### Usage
+
 Create a formation class using artisan:
 
 ```
