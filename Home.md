@@ -2,7 +2,7 @@
 
 Formations combine Laravel features to form functioning API endpoints.
 
-The index endpoint comes with search, sort, and filters.
+The index endpoint comes with [search, sort & filters](https://github.com/headlesslaravel/formations/wiki/Filters)
 
 Response modes include Inertia, Blade or JSON.
 
