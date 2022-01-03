@@ -2,17 +2,20 @@ If you want to control the request validation or endpoint responses...
 
 you can override the following class definitions on a formation:
 
+
+---
+
+
+The form request for creating a resource
 ```php
-// the form request for creating a resource
-
 public $create = CreateArticleRequest::class;
-
-// the form request for upadting a resource
-
+```
+The form request for upadting a resource
+```php
 public $update = UpdateArticleRequest::class;
-
-// the api resource for resource responses
-
+```
+The api resource for resource responses
+```php
 public $resource = ArticleResource::class;
 ```
 
@@ -20,7 +23,8 @@ You can also override the controllers used:
 
 ```php
 public $controller = \HeadlessLaravel\Formations\ResourceController::class;
-
+```
+```php
 public $nested = \HeadlessLaravel\Formations\NestedController::class;
 ```
 
