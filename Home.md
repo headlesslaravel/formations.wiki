@@ -1,6 +1,6 @@
 ### Install
 
-Add to a Laravel project using composer:
+Add to a Laravel / PHP 8+ project using composer:
 ```
 composer require headlesslaravel/formations
 ```
