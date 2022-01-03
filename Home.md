@@ -1,3 +1,11 @@
+### Overview
+
+Formations combine Laravel features to form functioning API endpoints.
+
+The index endpoint comes with search, sort, and filters.
+
+Response modes include Inertia, Blade or JSON.
+
 ### Install
 
 Add to a Laravel 8+ / PHP 8+ project using composer:
