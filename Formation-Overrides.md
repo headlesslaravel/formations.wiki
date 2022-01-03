@@ -3,9 +3,15 @@ If you want to control the request validation or endpoint responses...
 you can override the following class definitions on a formation:
 
 ```php
+// the form request for creating a resource
+
 public $create = CreateArticleRequest::class;
 
+// the form request for upadting a resource
+
 public $update = UpdateArticleRequest::class;
+
+// the api resource for resource responses
 
 public $resource = ArticleResource::class;
 ```
