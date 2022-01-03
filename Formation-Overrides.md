@@ -44,3 +44,24 @@ class ArticelController extends ResourceController
 }
 ```
 Then add ArticleController as `$controller` in your ArticleFormation
+
+
+### Formations in custom controllers
+
+You can use a formation in a controller method. 
+
+```php
+<?php
+
+class ArticleController
+{
+    public function index(ArticleFormation $articles)
+    {
+        $articles->validate();
+        
+        return view('articles.index', [
+            'articles' => $articles->results()
+        ]);
+    }
+}
+```
