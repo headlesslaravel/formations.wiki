@@ -23,17 +23,17 @@ Route::formation('authors', AuthorFormation::class);
 ```php
 Route::formation('authors.articles', ArticleFormation::class);
 ```
-| Method | Action | Endpoint | Name | Description |
-| --------|--------|----------|-------|-------------|
-| GET | index | /authors/1/articles | authors.articles.index | List all articles of an author |
-| GET | show | /authors/1/articles/1 | authors.articles.show | Show single article of an author |
-| GET | create | /authors/1/articles/new | authors.articles.create | Show resources for creating an article |
-| POST | store | /authors/1/articles/new | authors.articles.store | Handle the creating of a article |
-| GET | edit | /authors/1/articles/1/edit | authors.articles.edit | Show resources for updating an article |
-| PUT | edit | /authors/1/articles/1/edit | authors.articles.update | Handle the updating of a article |
-| DELETE | destroy | /authors/1/articles/1/ | authors.articles.destory | Handle the destroying of a article |
-| PUT | restore | /authors/1/articles/1/restore | authors.articles.restore | Handle the restoring of a article |
-| DELETE | force-delete | /authors/1/articles/1/force-delete | authors.articles.force-delete | Handle the force deleting of a article |
+| Method | Action | Endpoint | Name |
+| --------|--------|----------|-------|
+| GET | index | /authors/1/articles | authors.articles.index |
+| GET | show | /authors/1/articles/1 | authors.articles.show |
+| GET | create | /authors/1/articles/new | authors.articles.create |
+| POST | store | /authors/1/articles/new | authors.articles.store |
+| GET | edit | /authors/1/articles/1/edit | authors.articles.edit |
+| PUT | edit | /authors/1/articles/1/edit | authors.articles.update |
+| DELETE | destroy | /authors/1/articles/1/ | authors.articles.destory |
+| PUT | restore | /authors/1/articles/1/restore | authors.articles.restore |
+| DELETE | force-delete | /authors/1/articles/1/force-delete | authors.articles.force-delete |
 
 ### Pivot Resource Routes
 
