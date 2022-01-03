@@ -6,8 +6,8 @@ Full resourceful controllers are available including soft delete endpoints.
 ```php
 Route::formation('authors', AuthorFormation::class);
 ```
-| Method | Action | Endpoint | Name | Description |
-| --------|--------|----------|-------|-------------|
+| Method | Action | Endpoint | Name |
+| --------|--------|----------|-------|
 | GET | index | /authors/ | authors.articles.index |
 | GET | show | /authors/1 | authors.articles.show |
 | GET | create | /authors/new | authors.articles.create | 
