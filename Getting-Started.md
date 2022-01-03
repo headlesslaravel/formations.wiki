@@ -4,7 +4,7 @@ Create a formation class using artisan:
 php artisan make:formation ArticleFormation
 ```
 
-And then [route the formation](https://github.com/headlesslaravel/formations/wiki/Route-Formations)
+And then [route the formation](https://github.com/headlesslaravel/formations/wiki/Routes)
 
 ```php
 Route::formation('articles', ArticleFormation::class);
