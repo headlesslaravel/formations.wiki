@@ -1,9 +1,13 @@
+
+### Resource Routes
+
 Full resourceful controllers are available including soft delete endpoints.
 
 ```php
 Route::formation('authors', AuthorFormation::class);
 ```
-And even handles nested relationships:
+### Nested Resource Routes
+
 ```php
 Route::formation('authors.articles', ArticleFormation::class);
 ```
@@ -14,7 +18,8 @@ Route::formation('authors.articles', ArticleFormation::class);
 
 todo: create, store, edit, update, delete, force-delete, restore
 
-And even handles pivot relationships:
+### Pivot Resource Routes
+
 ```php
 Route::formation('authors.articles', ArticleFormation::class)->pivot();
 ```
