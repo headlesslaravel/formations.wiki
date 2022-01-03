@@ -7,10 +7,18 @@ And even handles nested relationships:
 ```php
 Route::formation('authors.articles', ArticleFormation::class);
 ```
+And even handles pivot relationships:
+```php
+Route::formation('authors.articles', ArticleFormation::class)->pivot();
+```
 3rd parameter is the methods / endpoints you would like to produce:
 ```php
 Route::formation('authors.articles', ArticleFormation::class, ['index']);
 ```
+
+
+
+### TODO: doesnt work yet 
 
 The following will be guessed based on the model, or overide like so:
 ```php
