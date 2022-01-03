@@ -7,34 +7,29 @@ And even handles nested relationships:
 ```php
 Route::formation('authors.articles', ArticleFormation::class);
 ```
+| Method | Action | Endpoint | Name | Description |
+| --------|--------|----------|-------|-------------|
+| GET | index | /authors/1/articles | authors.articles.index | List all articles of an author |
+| GET | show | /authors/1/articles/1 | authors.articles.show | Show single article of an author |
+
+todo: create, store, edit, update, delete, force-delete, restore
+
 And even handles pivot relationships:
 ```php
 Route::formation('authors.articles', ArticleFormation::class)->pivot();
 ```
+
+| Method | Action | Endpoint | Name | Description |
+| --------|--------|----------|-------|-------------|
+| GET | index | /posts/1/tags | posts.tags.index | List all tags of a post |
+| GET | show | /posts/1/tags/1 | posts.tags.show | Show single tag of a post |
+| POST | sync | /posts/1/tags/sync | posts.tags.sync | Accepts `selected` array of tags to sync  |
+| POST | toggle | /posts/1/tags/toggle | posts.tags.toggle | Accepts `selected` array of tags to toggle |
+| POST | attach | /posts/1/tags/attach | posts.tags.attach | Accepts `selected` array of tags to attach |
+| DELETE | detach | /posts/1/tags/toggle | posts.tags.detach | Accepts `selected` array of tags to detach |
+
 3rd parameter is the methods / endpoints you would like to produce:
 ```php
 Route::formation('authors.articles', ArticleFormation::class, ['index']);
 ```
-
-
-
-### TODO: doesnt work yet 
-
-The following will be guessed based on the model, or overide like so:
-```php
-public $create = CreateArticleRequest::class;
-
-public $update = UpdateArticleRequest::class;
-
-public $resource = ArticleResource::class;
-```
-
-You can also override the controllers used:
-
-```php
-public $controller = \Dillingham\Formations\ResourceController::class;
-
-public $nested = \Dillingham\Formations\NestedController::class;
-```
-
-And or extend the controller and override a single method.
+Only `index` will be defined based on this option.
