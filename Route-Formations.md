@@ -50,7 +50,9 @@ Route::formation('authors.articles', ArticleFormation::class)->pivot();
 | POST | attach | /posts/1/tags/attach | posts.tags.attach | Accepts `selected` array of tags to attach |
 | DELETE | detach | /posts/1/tags/toggle | posts.tags.detach | Accepts `selected` array of tags to detach |
 
-3rd parameter is the methods / endpoints you would like to produce:
+### Limiting routes
+
+The 3rd parameter is the methods / endpoints you would like to produce:
 ```php
 Route::formation('authors.articles', ArticleFormation::class, ['index']);
 ```
