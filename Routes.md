@@ -8,15 +8,15 @@ Route::formation('authors', AuthorFormation::class);
 ```
 | Method | Action | Endpoint | Name |
 | --------|--------|----------|-------|
-| GET | index | /authors/ | authors.articles.index |
-| GET | show | /authors/1 | authors.articles.show |
-| GET | create | /authors/new | authors.articles.create | 
-| POST | store | /authors/new | authors.articles.store | 
-| GET | edit | /authors/1/edit | authors.articles.edit | 
-| PUT | edit | /authors/1/edit | authors.articles.update | 
-| DELETE | destroy | /authors/1/ | authors.articles.destory | 
-| PUT | restore | /authors/1/restore | authors.articles.restore | 
-| DELETE | force-delete | /authors/1/force-delete | authors.articles.force-delete |
+| GET | index | /authors/ | authors.index |
+| GET | show | /authors/1 | authors.show |
+| GET | create | /authors/new | authors.create | 
+| POST | store | /authors/new | authors.store | 
+| GET | edit | /authors/1/edit | authors.edit | 
+| PUT | edit | /authors/1/edit | authors.update | 
+| DELETE | destroy | /authors/1/ | authors.destory | 
+| PUT | restore | /authors/1/restore | authors.restore | 
+| DELETE | force-delete | /authors/1/force-delete | authors.force-delete |
 
 ### Nested Resource Routes
 
