@@ -57,7 +57,7 @@ To choose only specific routes, call `->only()` with the `action` name
 Only `index` will be defined based on this example:
 
 ```php
-Route::formation('authors.articles', ArticleFormation::class)->('index');
+Route::formation('authors.articles', ArticleFormation::class)->only('index');
 ```
 
 To choose what routes not to include, call `->except()` with the `action` name
@@ -65,5 +65,5 @@ To choose what routes not to include, call `->except()` with the `action` name
 `index` will be the only not included route based on this example:
 
 ```php
-Route::formation('authors.articles', ArticleFormation::class)->except('index');
+Route::formation('authors.articles', ArticleFormation::class)->except(['index']);
 ```
