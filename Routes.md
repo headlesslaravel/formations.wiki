@@ -50,10 +50,20 @@ Route::formation('authors.articles', ArticleFormation::class)->pivot();
 | POST | attach | /posts/1/tags/attach | posts.tags.attach | Accepts `selected` array of tags to attach |
 | DELETE | detach | /posts/1/tags/toggle | posts.tags.detach | Accepts `selected` array of tags to detach |
 
-### Limiting routes
+### Specific Routes
 
-The 3rd parameter is the methods / endpoints you would like to produce:
+To choose only specific routes, call `->only()` with the `action` name
+
+Only `index` will be defined based on this example:
+
 ```php
-Route::formation('authors.articles', ArticleFormation::class, ['index']);
+Route::formation('authors.articles', ArticleFormation::class)->('index');
 ```
-Only `index` will be defined based on this option.
+
+To choose what routes not to include, call `->except()` with the `action` name
+ 
+`index` will be the only not included route based on this example:
+
+```php
+Route::formation('authors.articles', ArticleFormation::class)->except('index');
+```
