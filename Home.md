@@ -27,12 +27,12 @@ Lets create a formation class using artisan.
 php artisan make:formation ArticleFormation
 ```
 
-And then [route the formation](https://github.com/headlesslaravel/formations/wiki/Routes) for a full resource experience:
+And then route the formation to create the fully functioning resource: [view routes](https://github.com/headlesslaravel/formations/wiki/Routes)
 
 ```php
 Route::formation('articles', ArticleFormation::class);
 ```
-This file will be located in `App\Http\Formations`
+Here is the formation located in `App\Http\Formations` with example [search, sort & filters](https://github.com/headlesslaravel/formations/wiki/Filters)
 
 ```php
 <?php
