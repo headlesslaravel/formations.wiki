@@ -21,9 +21,7 @@ php artisan vendor:publish --provider="HeadlessLaravel\Formations\FormationProvi
 
 Lets create a formation class using artisan.
 
-The model will be guessed based on the formation name. 
-
-To explicitly define the model, pass an option `--model=App\\Models\\Article`:
+> The model will be guessed based on the formation name or pass an option `--model=App\\Models\\Article`:
 
 ```
 php artisan make:formation ArticleFormation
