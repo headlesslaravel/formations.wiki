@@ -62,7 +62,7 @@ Route::formation('authors.articles', ArticleFormation::class)->only('index');
 
 To choose what routes not to include, call `->except()` with the `action` name
  
-`index` will be the only not included route based on this example:
+`index` will be the only route not included route based on this example:
 
 ```php
 Route::formation('authors.articles', ArticleFormation::class)->except(['index']);
