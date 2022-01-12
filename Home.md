@@ -19,17 +19,22 @@ php artisan vendor:publish --provider="HeadlessLaravel\Formations\FormationProvi
 
 ### Usage
 
-Create a formation class using artisan:
+Lets create a formation class using artisan.
+
+The model will be guessed based on the formation name. 
+
+To explicitly define the model, pass an option `--model=App\\Models\\Article`:
 
 ```
 php artisan make:formation ArticleFormation
 ```
 
-And then [route the formation](https://github.com/headlesslaravel/formations/wiki/Routes)
+And then [route the formation](https://github.com/headlesslaravel/formations/wiki/Routes) for a full resource experience:
 
 ```php
 Route::formation('articles', ArticleFormation::class);
 ```
+This file will be located in `App\Http\Formations`
 
 ```php
 <?php
