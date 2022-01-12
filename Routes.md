@@ -48,7 +48,7 @@ Route::formation('authors.articles', ArticleFormation::class)->pivot();
 | POST | sync | /posts/1/tags/sync | posts.tags.sync | Accepts `selected` array of tags to sync  |
 | POST | toggle | /posts/1/tags/toggle | posts.tags.toggle | Accepts `selected` array of tags to toggle |
 | POST | attach | /posts/1/tags/attach | posts.tags.attach | Accepts `selected` array of tags to attach |
-| DELETE | detach | /posts/1/tags/toggle | posts.tags.detach | Accepts `selected` array of tags to detach |
+| DELETE | detach | /posts/1/tags/detach | posts.tags.detach | Accepts `selected` array of tags to detach |
 
 ### Specific Routes
 
