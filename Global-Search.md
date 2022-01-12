@@ -9,7 +9,8 @@ Route::seeker('search', [
 
 This will use the following formation details to populate the response
 
-- `$display` property on each formation for the results
+- `$model` for what model to query
+- `$display` for what model value to display in results
 - `$detailRouteName` to make a result link (guessed by default based on formation)
 - `$search` for what columns are searchable
 
