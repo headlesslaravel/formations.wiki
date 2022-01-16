@@ -4,7 +4,7 @@
 Full resourceful controllers are available including soft delete endpoints.
 
 ```php
-Route::formation('authors', AuthorFormation::class);
+Route::formation(AuthorFormation::class)->resource('articles');
 ```
 | Method | Action | Endpoint | Name |
 | --------|--------|----------|-------|
@@ -21,7 +21,7 @@ Route::formation('authors', AuthorFormation::class);
 ### Nested Resource Routes
 
 ```php
-Route::formation('authors.articles', ArticleFormation::class);
+Route::formation(ArticleFormation::class)->nested('authors.articles');
 ```
 | Method | Action | Endpoint | Name |
 | --------|--------|----------|-------|
@@ -38,7 +38,7 @@ Route::formation('authors.articles', ArticleFormation::class);
 ### Pivot Resource Routes
 
 ```php
-Route::formation('authors.articles', ArticleFormation::class)->pivot();
+Route::formation(ArticleFormation::class)->pivot('authors.articles');
 ```
 
 | Method | Action | Endpoint | Name | Description |
@@ -57,13 +57,5 @@ To choose only specific routes, call `->only()` with the `action` name
 Only `index` will be defined based on this example:
 
 ```php
-Route::formation('authors.articles', ArticleFormation::class)->only('index');
-```
-
-To choose what routes not to include, call `->except()` with the `action` name
- 
-`index` will be the only route not included route based on this example:
-
-```php
-Route::formation('authors.articles', ArticleFormation::class)->except(['index']);
+Route::formation(ArticleFormation::class)->only('index');
 ```
