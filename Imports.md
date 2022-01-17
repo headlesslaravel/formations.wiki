@@ -18,6 +18,11 @@ public function import(): array
         Field::make('body')->rules(['required', 'min:2']),
         Field::make('author')->relation('name')->rules(['required', 'exists:users,name']),
     ];
-}  ];
-    }
+}
 ```
+
+### Errors Email
+
+Any rows that fail will be skipped and emailed to you with the validation messages
+
+This makes it very easy to re-upload only the failed rows after you correct the errors.
