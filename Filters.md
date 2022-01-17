@@ -137,10 +137,10 @@ Filter::make('written-by')->search([
 
 Below are a few filters for Laravel's Eloquent relationships.
 
-### related
+### relation
 Results by a relationship primary key:
 ```php
-Filter::make('author')->related(),
+Filter::make('author')->relation(),
 ```
 ```
 /articles?author=1
