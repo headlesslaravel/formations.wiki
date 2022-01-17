@@ -1,4 +1,6 @@
-Importing models is very easy with formations:
+Importing models is very easy with formations
+
+### Routing
 
 ```php
 Route::formation(ArticleFormation::class)->import()
@@ -7,6 +9,8 @@ Route::formation(ArticleFormation::class)->import()
 Which creates a `POST /imports/articles` endpoint 
 
 And accepts a CSV upload via the `file` request parameter.
+
+### Fields
 
 Lastly, define the accepted fields within your formation:
 
