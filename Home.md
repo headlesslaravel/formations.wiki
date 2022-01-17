@@ -30,7 +30,7 @@ php artisan make:formation ArticleFormation
 And then route the formation to create the fully functioning resource: [view routes](https://github.com/headlesslaravel/formations/wiki/Routes)
 
 ```php
-Route::formation('articles', ArticleFormation::class);
+Route::formation(ArticleFormation::class);
 ```
 Here is the formation located in `App\Http\Formations` with example [search, sort & filters](https://github.com/headlesslaravel/formations/wiki/Filters)
 
