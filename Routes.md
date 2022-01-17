@@ -21,7 +21,7 @@ Route::formation(AuthorFormation::class)->resource('articles');
 ### Nested Resource Routes
 
 ```php
-Route::formation(ArticleFormation::class)->nested('authors.articles');
+Route::formation(ArticleFormation::class)->resource('authors.articles');
 ```
 | Method | Action | Endpoint | Name |
 | --------|--------|----------|-------|
@@ -38,7 +38,7 @@ Route::formation(ArticleFormation::class)->nested('authors.articles');
 ### Pivot Resource Routes
 
 ```php
-Route::formation(ArticleFormation::class)->pivot('authors.articles');
+Route::formation(ArticleFormation::class)->resource('authors.articles')->pivot();
 ```
 
 | Method | Action | Endpoint | Name | Description |
