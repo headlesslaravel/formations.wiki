@@ -3,12 +3,9 @@ Importing models is very easy with formations
 ### Routing
 
 ```php
-Route::formation(ArticleFormation::class)->import()
+Route::formation(ArticleFormation::class)->resource('articles')->import()
 ```
 
-```php
-Route::formation(AuthorFormation::class)->resource('articles');
-```
 | Method | Action | Endpoint | Name | Description |
 | --------|--------|----------|-------|-----------|
 | GET | create | /imports/{resource}| posts.imports.create | Download a import template file of headers |
