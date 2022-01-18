@@ -6,9 +6,14 @@ Importing models is very easy with formations
 Route::formation(ArticleFormation::class)->import()
 ```
 
-Which creates a `POST /imports/articles` endpoint 
+```php
+Route::formation(AuthorFormation::class)->resource('articles');
+```
+| Method | Action | Endpoint | Name | Description |
+| --------|--------|----------|-------|-----------|
+| GET | create | /imports/{resource}| posts.imports.create | Download a import template file of headers |
+| POST | store | /imports/{resource} | posts.imports.store | Accepts `file`, an upload of what to import  |
 
-And accepts a CSV upload via the `file` request parameter.
 
 ### Fields
 
