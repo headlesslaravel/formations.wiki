@@ -23,6 +23,7 @@ public function import(): array
         Field::make('title')->rules(['required', 'min:2']),
         Field::make('body')->rules(['required', 'min:2']),
         Field::make('author.name')->rules(['required', 'exists:users,name']),
+        Field::make('category_name', 'category.name')->rules(['required', 'exists:users,name']),
     ];
 }
 ```
